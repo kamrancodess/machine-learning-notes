@@ -32,3 +32,39 @@ print(f"Accuracy: {accuracy * 100:.2f}%")
 ## Key Idea
 
 The goal is to keep the process clear, repeatable, and easy to debug.
+
+## Saving a Model
+
+After training, a model can be saved with Joblib:
+
+```python
+import joblib
+
+joblib.dump(model, "model.pkl")
+```
+
+Load it again:
+
+```python
+loaded_model = joblib.load("model.pkl")
+```
+
+## Professional Workflow Tips
+
+- Keep dataset paths clear
+- Use meaningful variable names
+- Validate required columns
+- Print clean evaluation results
+- Save trained models only after successful training
+- Keep training code separate from app code
+
+## Common Project Files
+
+```text
+dataset.csv
+train_model.py
+predictor.py
+model.pkl
+requirements.txt
+README.md
+```
